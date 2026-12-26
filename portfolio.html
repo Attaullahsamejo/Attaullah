@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full-stack Marketing and Branding Agency</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Google Fonts for Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500;1,700&family=Poppins:wght@300;400&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet"> -->
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- GSAP for Professional Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="/CSS/portfolio.css">
+</head>
+
+    <body class="antialiased  bg-brandDark">
+        <div id="canvas-wrapper"></div>
+            <!-- Navigation Bar -->
+            <div class="relative z-10"></div>
+        <div id="navbar"></div>
+
+        <main class="relative text-white min-h-screen overflow-hidden">
+            <div class="relative">
+                <section class="relative pt-90 flex flex-col items-center justify-center text-white text-center px-4 z-10 index-main-padding">
+                    <div class="hero-section-shadow"></div>
+                        <div class="hero-left-shadow"><img src="Images/left.png"></div>
+                        <div class="hero-right-shadow"><img src="Images/right.png"></div>
+                            <span class="bg-white/10 text-sm available-text px-4 py-1 rounded-full border border-white/20 text-green-400 mb-4 z-10">● Available for New Projects</span>
+                            <h1 class="hero-text z-10 olivera-font italic">Coding. Designing. Innovating. <br> Across Channels</h1>
+                            <p class="mt-4 text-gray-300 text-xl z-10 poppins-font main-banner-para">Turning Ideas into Functional, Stunning Interfaces.</p>
+                            <div class="example-2 footer-btn mt-6">
+                                <button class="inner flex justify-center poppins-font text-xl items-center" style="background:linear-gradient(90deg,rgb(84, 47, 140),rgb(132, 72, 187));box-shadow:0 0 100px #9561c540,
+                                    0 0 40px #9561c550, 0 0 80px #9561c570, 0 0 120px #9561c530">Discuss your project<!-- --> 
+                                </button>
+                            </div>
+                </section>
+
+                <div class="relative w-full flex justify-center items-center overflow-hidden second-ring-css">
+                    <div class="bg-[url('Images/second-ring.png')] bg-no-repeat bg-cover second-ring-bg" style="transform: translateY(0px);"></div>
+                        <div class="relative z-10 w-full max-w-[90%] overflow-hidden rounded-xl">
+                            <div class="pointer-events-none absolute z-30 transition-opacity duration-300" style="background: radial-gradient(at 30% 50%, rgb(208, 128, 255) 0%, rgba(134, 76, 255, 0.8) 40%, rgba(98, 0, 255, 0.5) 65%, transparent 80%); filter: blur(120px); width: 450px; height: 450px; position: absolute; border-radius: 50%; transform: translate(-50%, -50%); left: 1040.45px; top: 636.547px; opacity: 0;"></div>
+                                <div class="absolute inset-0 z-20 rounded-xl pointer-events-none transition-opacity duration-300" style="opacity: 0; border: 2px solid rgba(208, 128, 255, 0.6); box-shadow: rgba(208, 128, 255, 0.4) 0px 0px 20px, rgba(134, 76, 255, 0.4) 0px 0px 60px, rgba(255, 255, 255, 0.1) 0px 0px 10px inset; backdrop-filter: blur(2px); border-radius: inherit;"></div>
+                                    <div class="relative bg-white/5 backdrop-blur-md rounded-xl p-10 overflow-hidden z-30">
+                                        <div class="second-ring-spotlight"></div>
+                                        <div class="w-6xl ring-section-max-width flex flex-col md:flex-row justify-between items-center gap-12 mx-auto py-40">
+                                            <div class="text-center md:text-left ring-left-width">
+                                                <p class="text-white/80 leading-relaxed mt-[-20px] poppins-font mb-4">I design and build websites and applications that bring your ideas to life. Every project I take on is tailored to your vision, ensuring clean code, beautiful UI, and smooth user experience.</p>
+                                                <p class="text-white/80 leading-relaxed poppins-font mb-4">From interactive web apps to stunning UI designs, I combine creativity and technical skills to deliver solutions that are both functional and visually appealing. My goal is to create experiences that engage users and drive results.</p>
+                                                <p class="text-white/80 leading-relaxed poppins-font">I collaborate closely with clients to understand their needs and provide custom solutions that make an impact. With my expertise in coding and design, you gain a developer and designer committed to turning your ideas into reality.</p>
+                                            </div>
+
+                                            <div class="relative flex justify-center items-center ring-left-width">
+                                            <img alt="Decorative Graphic" loading="lazy" width="500" height="500" decoding="async" data-nimg="1" style="color:transparent" src="Images/second right.png">
+                                            </div>
+                                        </div>
+                                    </div>
+                        </div>
+                </div>
+            </div> 
+
+            <section class="creative-main">
+  <div class="max-container-width">
+    <div class="inner-heading">
+      <h2 class="olivera-font italic">Our Unrestricted <br><span class="inner-heading-span">Process!</span></h2>
+    </div>
+ 
+    <div class="creative-menu olivera-font italic">
+      <div class="creative-menu-item"><span class="creative-menu-span">UI/UX Design</span>
+        <div class="glass-card"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 18v3"/></svg></div></div>
+      <div class="creative-menu-item"><span class="creative-menu-span">Web Development</span>
+        <div class="glass-card"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div></div>
+      <div class="creative-menu-item"><span class="creative-menu-span">Digital Marketing</span>
+        <div class="glass-card"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div></div>
+      <div class="creative-menu-item"><span class="creative-menu-span">Brand Design &amp; Management</span>
+        <div class="glass-card"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></div></div>
+      <div class="creative-menu-item"><span class="creative-menu-span">Mobile App Development</span>
+        <div class="glass-card"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div></div>
+      <div class="creative-menu-item"><span class="creative-menu-span">Search Engine Optimization</span>
+        <div class="glass-card"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div></div>
+    </div>
+  </div>
+
+</section>
+
+
+            <section class="portfolio-main-wrapper relative z-10" id="portfolio">
+                <div class="w-6xl mx-auto max-container-width">
+                    <div class="inner-heading text-center w-full">
+                        <h2 class="olivera-font italic">
+                            <span class="inner-heading-top">What We’ve</span> <br>
+                            <span class="inner-heading-span">Achieved Till Now</span>
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="w-full overflow-hidden py-8 mt-16">
+                    <div class="swiper portfolio-slider">
+                        <div class="swiper-wrapper" >
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/design-portfolio/shawarma-lite/">
+                                <img alt="Portfolio item 11" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/media-co-uk.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/design-portfolio/wefix/">
+                                <img alt="Portfolio item 12" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/earthane.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/social-media-portfolio/tech-ancestry/">
+                                <img alt="Portfolio item 13" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/media-co-uk.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/social-media-portfolio/bridle-360/">
+                                <img alt="Portfolio item 14" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/earthane.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/seo-portfolio/floor-express/">
+                                <img alt="Portfolio item 15" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/media-co-uk.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/seo-portfolio/suja-driving-school/">
+                                <img alt="Portfolio item 16" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/earthane.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/development-portfolio/media-co-uk/">
+                                <img alt="Portfolio item 1" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/media-co-uk.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/development-portfolio/earthane/">
+                                <img alt="Portfolio item 2" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/earthane.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/design-portfolio/shawarma-lite/">
+                                <img alt="Portfolio item 3" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/media-co-uk.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/design-portfolio/wefix/">
+                                <img alt="Portfolio item 4" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/earthane.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/social-media-portfolio/tech-ancestry/">
+                                    <img alt="Portfolio item 5" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/media-co-uk.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/social-media-portfolio/bridle-360/">
+                                <img alt="Portfolio item 6" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/earthane.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/seo-portfolio/floor-express/">
+                                <img alt="Portfolio item 7" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/media-co-uk.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/seo-portfolio/suja-driving-school/">
+                                <img alt="Portfolio item 8" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/earthane.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/development-portfolio/media-co-uk/">
+                                <img alt="Portfolio item 9" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/media-co-uk.png"></a>
+                            </div>
+                            <div class="swiper-slide home-portfolio-slide">
+                                <a href="/development-portfolio/earthane/">
+                                <img alt="Portfolio item 10" loading="lazy" width="300" height="300" decoding="async" data-nimg="1" class="rounded-2xl w-full h-auto max-h-[400px] object-cover object-center" style="color:transparent" src="Images/earthane.png"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-center mt-3">
+                <div class="nav-btn example-2">
+                    <button class="inner flex justify-center gap-2 poppins-font text-2xl items-center" style="background:linear-gradient(90deg,rgb(84, 47, 140),rgb(132, 72, 187));box-shadow:0 0 100px #9561c540,0 0 40px #9561c550, 0 0 80px #9561c570, 0 0 120px #9561c530">View All</button>
+                </div>
+            </div>
+            </section>
+
+            <div class="max-container-width w-6xl mx-auto flex justify-center brand-secton-main md:pt-100 py-40 z-10 relative">
+                <div class="brand-secton-wrap center-content middle-quote-font">
+                    <h3 class="text-center olivera-font italic">A brand’s success goes beyond the launch. It exists because 
+                        <br>of continuous efforts for growth, visibility, and conversions. That’s 
+                        <br>precisely what Vibrant Media Inc. does!
+                    </h3>
+                </div>
+            </div>
+
+            <div class="testimonial-main-wrap z-10 relative">
+                <div class="relative w-6xl max-container-width mx-auto text-white">
+                    <div class="swiper testimonial-swiper mx-auto">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                    <div class="flex flex-col md:flex-row gap-8 md:gap-12">
+                                    <div class="w-[30%] testimonial-img-width rounded-lg overflow-hidden">
+                                    <img src="Images/testi-3.png" alt="Omar Locos" class="object-cover w-full">
+                                    </div>
+                                    <div class="w-[70%] text-[28px] flex flex-col justify-around home-testimonial-text">
+                                        <h3 class="olivera-font italic">“<!-- -->Vibrant Media has been a game-changer for my business. They created a bold and memorable logo, a brand identity that truly stands out, and a website that looks amazing and works flawlessly. They are now managing our SEO, and we’re already seeing great progress in online visibility and leads. The team is professional, creative, and easy to work with. Highly recommended for anyone serious about growing their brand.<!-- -->”</h3>
+                                        <p class="mt-6 font-normal poppins-font"><strong class="testi-name">Omar Locos</strong> <br>Owner and Director, Locos Customs<!-- --> <br>United Kingdom</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide swiper-slide-prev" data-swiper-slide-index="0" style="width: 1152px;">
+                                <div class="flex flex-col md:flex-row gap-8 md:gap-12">
+                                    <div class="w-[30%] testimonial-img-width rounded-lg overflow-hidden">
+                                        <img src="Images/testi-1.png" alt="Dr. Lee Hutchinson" class="object-cover w-full"></div>
+                                        <div class="w-[70%] text-[28px] flex flex-col justify-around home-testimonial-text">
+                                            <h3 class="olivera-font italic">“<!-- -->Working with Vibrant Media Inc was transformative. They took my chaotic ideas and turned them into a powerful, cohesive brand and a world-class digital experience. From bold design to strategic execution, every detail was intentional. VMI isn't just creative, they’re commercially sharp and truly collaborative. Highly recommended.<!-- -->”</h3>
+                                            <p class="mt-6 font-normal poppins-font"><strong class="testi-name">Dr. Lee Hutchinson</strong> <br>Group Chief Executive Officer, Eaton SAKS International Group<!-- --> <br>United Arab Emirates</p>
+                                        </div>
+                                    </div>
+                            </div>
+
+                            <div class="swiper-slide swiper-slide-active" data-swiper-slide-index="1" style="width: 1152px;">
+                                <div class="flex flex-col md:flex-row gap-8 md:gap-12">
+                                    <div class="w-[30%] testimonial-img-width rounded-lg overflow-hidden">
+                                        <img src="Images/testi-2.png" alt="Lisa Andria" class="object-cover w-full"></div>
+                                        <div class="w-[70%] text-[28px] flex flex-col justify-around home-testimonial-text">
+                                            <h3 class="olivera-font italic">“<!-- -->Vibrant Media delivered an exceptional experience from start to finish. The team is professional, approachable, and truly understands how to bring a vision to life. They created a visually stunning and strategically sound website, explaining every recommendation with clarity and purpose. I look forward to continuing our collaboration. Highly recommended.<!-- -->”</h3>
+                                            <p class="mt-6 font-normal poppins-font"><strong class="testi-name">Lisa Andria</strong> <br>Owner &amp; Director, Ladies Who Leap<!-- --> <br>USA</p>
+                                        </div>
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+
+                            <div class="swiper-pagination mt-10 flex justify-center gap-4"></div>
+
+                            <div class="swiper-prev cursor-pointer text-xl swiper-btn">
+                                <img src="Images/arrow-left.png">
+                            </div>
+                            
+                            <div class="swiper-next cursor-pointer text-xl swiper-btn">
+                                <img src="Images/arrow-right.png">
+                            </div>
+                </div>
+            </div>
+
+            <!-- Skills section -->
+            <div class="tech-main-shadow relative overflow-x-hidden mt-30 z-10 relative">
+                <div class="tech-main-shadow-wrap">
+                    <img src="Images/skill-bg-shadow.png">
+                </div>
+                
+                <div class="technologia-main relative">
+                    <div class="max-container-width w-6xl mx-auto">
+                        <div class="inner-heading text-center w-full">
+                            <h2 class="olivera-font italic"><span class="inner-heading-top">Trusted Tools Behind </span><br><span class="inner-heading-span">Every Deliverable</span></h2>
+                        </div>
+                        <div class="technologia-logos mt-30">
+                            <img src="Images/logos.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-container-width w-6xl mx-auto flex justify-center great-main items-center z-10 relative">
+                <div class="great-design-wrap center-content middle-quote-font">
+                    <h3 class="text-center olivera-font italic">The best agency doesn’t deliver more.<br> It delivers what’s needed.</h3>
+                    <div class="flex justify-center mt-3">
+                        <div class="hero-btn example-2">
+                            <button class="inner flex justify-center gap-2 poppins-font text-2xl items-center" style="background:linear-gradient(90deg,rgb(84, 47, 140),rgb(132, 72, 187));box-shadow:0 0 100px #9561c540,
+                                    0 0 40px #9561c550,
+                                    0 0 80px #9561c570,
+                                    0 0 120px #9561c530">Let's Talk<!-- --> 
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main> 
+        
+
+            <div id="footer"></div>
+    
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/923477143109" target="_blank" class="fixed bottom-8 right-8 z-[100] hover:scale-110 transition duration-300">
+                <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-[0_0_30px_rgba(34,197,94,0.4)]">
+                    <svg width="35" height="35" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                </div>
+            </a>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+
+<script>
+gsap.registerPlugin(ScrollTrigger);
+
+function initRingAnimation() {
+
+  if (window.innerWidth <= 767) {
+    ScrollTrigger.getAll().forEach(t => t.kill());
+    return;
+  }
+
+  const cards = gsap.utils.toArray(".service-ring-card");
+
+  const tl = gsap.timeline({
+    scrollTrigger: {
+      trigger: ".desktop-ring-slider",
+      end: `+=${(cards.length - 1) * window.innerHeight}`,
+      scrub: true,
+      pin: true
+    }
+  });
+
+  cards.forEach((card, i) => {
+
+    tl.to(card, {
+      opacity: 1,
+      y: 0,
+      duration: 0.2
+    });
+
+    if (i !== cards.length - 1) {
+      tl.to(card, {
+        opacity: 0,
+        y: -80,
+        duration: 0.2
+      }, "+=0.6");
+    }
+
+  });
+}
+
+initRingAnimation();
+
+window.addEventListener("resize", () => {
+  ScrollTrigger.getAll().forEach(t => t.kill());
+  initRingAnimation();
+});
+</script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+const swiper = new Swiper(".portfolio-slider", {
+    slidesPerView:"auto",
+    spaceBetween:30,
+    loop:true,
+    speed:1, // important
+    allowTouchMove:true,
+    freeMode:true,
+    freeModeMomentum:false
+});
+
+
+/* ===== CONTINUOUS MOTION ENGINE ===== */
+
+let speed = 1; // motion speed (0.2 slow — 1 fast)
+
+function smoothScroll(){
+    swiper.setTranslate(swiper.translate - speed);
+
+    if(swiper.translate <= swiper.maxTranslate()){
+        swiper.setTranslate(swiper.minTranslate());
+    }
+
+    requestAnimationFrame(smoothScroll);
+}
+
+requestAnimationFrame(smoothScroll);
+
+
+/* pause on hover */
+const slider = document.querySelector(".portfolio-slider");
+
+slider.addEventListener("mouseenter", ()=> speed = 0);
+slider.addEventListener("mouseleave", ()=> speed = 1);
+
+});
+</script>
+
+
+<script>
+const swiper = new Swiper(".testimonial-swiper", {
+    loop: true,
+    // autoHeight: true, 
+    speed: 1400,
+    slidesPerView: 1,
+    spaceBetween: 0,
+    centeredSlides: true,
+    autoplay: { delay: 4500, disableOnInteraction: false, pauseOnMouseEnter: false },
+    navigation: { nextEl: ".swiper-next", prevEl: ".swiper-prev" },
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+        renderBullet: (index, className) =>
+            `<span class="${className}"><span class="progress"></span></span>`
+    },
+    on: {
+        autoplayTimeLeft(s, time, progress) {
+            s.pagination.el.querySelectorAll(".progress").forEach((bar, i) => {
+                if (i < s.realIndex) bar.style.width = "100%";
+                else if (i === s.realIndex) bar.style.width = (1 - progress) * 100 + "%";
+                else bar.style.width = "0%";
+            });
+        }
+    }
+});
+</script>
+
+<script src="/js/include.js"></script>
+</body>
+</html>

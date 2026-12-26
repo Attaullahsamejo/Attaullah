@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full-stack Marketing and Branding Agency</title>
+    <!-- <title>Service page</title> -->
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts for Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- GSAP + ScrollTrigger (one version only; two versions conflict) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Site CSS (relative paths so they work on any server / folder) -->
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/portfolio.css">
+    <link rel="stylesheet" href="CSS/about-us.css">
+    <link rel="stylesheet" href="CSS/contact-us.css">
+    <!-- service.css last so its rules win -->
+    <link rel="stylesheet" href="CSS/service.css">
+</head>
+
+<body class="antialiased bg-brandDark">
+    <div id="canvas-wrapper"></div>
+
+    <!-- Navigation Bar -->
+    <div id="navbar"></div>
+
+    <main class="service-page relative text-white min-h-screen overflow-hidden">
+        <div class="relative">
+
+            <!-- Hero (shadows + hero content live in the same section) -->
+            <section class="relative pt-90 flex flex-col items-center justify-center text-white text-center px-4 z-10 index-main-padding">
+                <div class="hero-section-shadow"></div>
+                <div class="hero-left-shadow"><img src="Images/left.png" alt=""></div>
+                <div class="hero-right-shadow"><img src="Images/right.png" alt=""></div>
+
+                <div class="svc-hero">
+                    <span class="svc-tag">Available for projects</span>
+                    <h1 class="hero-text z-10 olivera-font italic">Software services that are <em>fast, scalable</em> &amp; built to last</h1>
+                    <p class="text-gray-300 text-xl z-10 poppins-font main-banner-para">From high-performance backends to data-driven dashboards, I help teams turn ideas into reliable software.</p>
+                    <a href="contact-page.html" class="svc-btn svc-btn-primary">Start a project</a>
+                    <a href="service.html" class="svc-btn svc-btn-ghost">View services</a>
+                </div>
+            </section>
+
+            <div class="svc-wrap">
+
+                <!-- Services -->
+                <section id="services" class="svc-section">
+                    <div class="svc-sec-head svc-reveal">
+                        <h2 class="olivera-font italic">What I do</h2>
+                        <p>End-to-end engineering services tailored to your product and your scale.</p>
+                    </div>
+                    <div class="svc-grid">
+                        <article class="svc-card svc-reveal">
+                            <div class="svc-icon">⚙️</div>
+                            <h3 class="role">Backend &amp; Microservices</h3>
+                            <p class="company">Robust, scalable architectures that grow with your user base.</p>
+                            <ul class="points"><li>REST &amp; GraphQL APIs</li><li>Microservice design</li><li>Database modelling</li></ul>
+                        </article>
+                        <article class="svc-card svc-reveal">
+                            <div class="svc-icon">🚀</div>
+                            <h3 class="role">Performance Optimization</h3>
+                            <p class="company">Faster algorithms and leaner systems for demanding workloads.</p>
+                            <ul class="points"><li>Algorithm tuning</li><li>Profiling &amp; bottleneck fixes</li><li>Caching strategies</li></ul>
+                        </article>
+                        <article class="svc-card svc-reveal">
+                            <div class="svc-icon">📊</div>
+                            <h3 class="role">Data Visualization</h3>
+                            <p class="company">Interactive dashboards that make data-driven decisions easy.</p>
+                            <ul class="points"><li>Custom dashboards</li><li>Charts &amp; reports</li><li>BI tool integration</li></ul>
+                        </article>
+                        <article class="svc-card svc-reveal">
+                            <div class="svc-icon">🌐</div>
+                            <h3 class="role">Web Development</h3>
+                            <p class="company">Modern, responsive websites and web apps with clean UI.</p>
+                            <ul class="points"><li>Responsive front-end</li><li>Full-stack apps</li><li>SEO-friendly builds</li></ul>
+                        </article>
+                        <article class="svc-card svc-reveal">
+                            <div class="svc-icon">☁️</div>
+                            <h3 class="role">Cloud &amp; DevOps</h3>
+                            <p class="company">Smooth deployments with automation you can trust.</p>
+                            <ul class="points"><li>CI/CD pipelines</li><li>Docker &amp; containers</li><li>Monitoring &amp; logging</li></ul>
+                        </article>
+                        <article class="svc-card svc-reveal">
+                            <div class="svc-icon">🛠️</div>
+                            <h3 class="role">Maintenance &amp; Consulting</h3>
+                            <p class="company">Code reviews, refactoring and technical guidance for your team.</p>
+                            <ul class="points"><li>Code audits</li><li>Legacy refactoring</li><li>Architecture advice</li></ul>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Process -->
+                <section id="process" class="svc-section">
+                    <div class="svc-sec-head svc-reveal">
+                        <h2 class="olivera-font italic">How we work</h2>
+                        <p>A simple, transparent process from first call to final delivery.</p>
+                    </div>
+                    <div class="svc-steps">
+                        <div class="svc-step svc-reveal"><span class="svc-dot"></span>
+                            <div class="svc-card">
+                                <h3>1. Discovery</h3>
+                                <p>We discuss your goals, users and constraints to define clear requirements.</p></div></div>
+                        <div class="svc-step svc-reveal">
+                            <span class="svc-dot"></span>
+                            <div class="svc-card">
+                                <h3>2. Planning &amp; Design</h3>
+                                <p>Architecture, timeline and milestones are agreed before any code is written.</p></div></div>
+                        <div class="svc-step svc-reveal">
+                            <span class="svc-dot"></span>
+                            <div class="svc-card">
+                                <h3>3. Development</h3>
+                                <p>Iterative builds with regular demos so you always see progress.</p></div></div>
+                        <div class="svc-step svc-reveal">
+                            <span class="svc-dot"></span>
+                            <div class="svc-card">
+                                <h3>4. Testing &amp; Launch</h3>
+                                <p>Thorough testing, smooth deployment and post-launch support.</p></div></div>
+                    </div>
+                </section>
+
+                <!-- Stats -->
+                <section id="stats" class="svc-section">
+                    <div class="svc-sec-head svc-reveal">
+                        <h2 class="olivera-font italic">Why work with me</h2></div>
+                    <div class="svc-stats">
+                        <div class="svc-stat svc-reveal"><b>20+</b><span>Projects delivered</span></div>
+                        <div class="svc-stat svc-reveal"><b>10+</b><span>Happy clients</span></div>
+                        <div class="svc-stat svc-reveal"><b>3+</b><span>Years experience</span></div>
+                        <div class="svc-stat svc-reveal"><b>24+</b><span>Hour response time</span></div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <div id="footer"></div>
+
+    <!-- Scripts (three.js loaded once) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="js/include.js"></script>
+</body>
+</html>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full-stack Marketing and Branding Agency</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Google Fonts for Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- GSAP for Professional Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="/CSS/portfolio.css">
+
+
+</head>
+
+    <body class="antialiased  bg-brandDark">
+        <div id="canvas-wrapper"></div>
+            <!-- Navigation Bar -->
+            <div class="relative z-10"></div>
+        <div id="navbar"></div>
+
+         <main class="relative text-white min-h-screen overflow-hidden">
+            <div class="relative">
+                <section class="relative pt-90 flex flex-col items-center justify-center text-white text-center px-4 z-10 index-main-padding">
+                    <div class="hero-section-shadow"></div>
+                        <div class="hero-left-shadow"><img src="Images/left.png"></div>
+                        <div class="hero-right-shadow"><img src="Images/right.png"></div>
+            <h3 class="text-4xl font-bold mb-16 text-center">Work <span class="text-neon">History</span></h3>
+                           
+                            
+                </section>
+            
+<style>
+  /* ---------- Timeline layout ---------- */
+  .timeline-item {
+    position: relative;
+    width: min(760px, 100%);
+    padding-left: 56px;
+  }
+ 
+  /* vertical line */
+  .timeline-item::before {
+    content: "";
+    position: absolute;
+    left: 11px;
+    top: 24px;
+    bottom: -24px;
+    width: 2px;
+    background: linear-gradient(to bottom, #22d3ee, rgba(34, 211, 238, 0));
+    border-radius: 2px;
+  }
+ 
+  /* dot */
+  .timeline-dot {
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #22d3ee;
+    box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.18),
+                0 0 18px rgba(34, 211, 238, 0.7);
+    transition: transform .35s ease, box-shadow .35s ease;
+  }
+ 
+  /* ---------- Card ---------- */
+  .card {
+    z-index: 1;
+    position: relative;
+    padding: 26px 30px 28px;
+    border-radius: 22px;
+    background: rgba(28, 18, 66, 0.72);
+    border: 1px solid rgba(167, 139, 250, 0.28);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    transition: transform .35s cubic-bezier(.2,.8,.2,1),
+                box-shadow .35s ease,
+                border-color .35s ease,
+                background .35s ease;
+    overflow: hidden;
+  }
+ 
+  /* top accent bar */
+  .card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 3px;
+    background: linear-gradient(90deg, #22d3ee, #a78bfa);
+    opacity: .85;
+  }
+ 
+  /* light sweep on hover */
+  .card::after {
+    content: "";
+    position: absolute;
+    top: 0; left: -60%;
+    width: 40%; height: 100%;
+    background: linear-gradient(100deg, transparent, rgba(255,255,255,.08), transparent);
+    transform: skewX(-20deg);
+    transition: left .7s ease;
+    pointer-events: none;
+  }
+ 
+  .timeline-item:hover .card {
+    transform: translateY(-6px);
+    background: rgba(38, 24, 88, 0.88);
+    border-color: rgba(34, 211, 238, 0.65);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.6),
+                0 0 0 1px rgba(34, 211, 238, 0.25),
+                0 0 35px rgba(34, 211, 238, 0.22);
+  }
+  .timeline-item:hover .card::after { left: 120%; }
+  .timeline-item:hover .timeline-dot {
+    transform: scale(1.2);
+    box-shadow: 0 0 0 6px rgba(34, 211, 238, 0.22),
+                0 0 28px rgba(34, 211, 238, 0.95);
+  }
+ 
+  /* ---------- Text ---------- */
+  .date {
+    display: inline-block;
+    font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+    font-size: 13px;
+    letter-spacing: .04em;
+    color: #22d3ee;
+    background: rgba(34, 211, 238, 0.12);
+    border: 1px solid rgba(34, 211, 238, 0.35);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+ 
+  .role {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 6px;
+  }
+ 
+  .company {
+    font-size: 16px;
+    font-weight: 600;
+    color: #e9defd;
+    margin-bottom: 18px;
+  }
+
+  .company span { color: #a78bfa; margin: 0 4px; }
+ 
+   .points { list-style: none; display: grid; gap: 10px; }
+ 
+  .points li {
+    position: relative;
+    padding-left: 24px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #d4cdf0;
+    transition: transform .25s ease, color .25s ease;
+  }
+  
+  .points li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: .6em;
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: #a78bfa;
+    transition: background .25s ease, box-shadow .25s ease;
+  }
+ 
+  .points li:hover {
+    transform: translateX(6px);
+    color: #ffffff;
+  }
+  .points li:hover::before {
+    background: #22d3ee;
+    box-shadow: 0 0 10px #22d3ee;
+  }
+ 
+  /* ---------- Responsive / a11y ---------- */
+  @media (max-width: 520px) {
+    .timeline-item { padding-left: 40px; }
+    .card { padding: 20px; }
+    .role { font-size: 22px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  } 
+</style>
+
+
+    <!-- Experience Timeline -->
+    <section id="experience">
+        <div class="container mx-auto px-6">
+            <!-- <h3 class="text-4xl font-bold mb-16 text-center">Work <span class="text-neon">History</span></h3> -->
+            <div class="max-w-3xl mx-auto space-y-12">
+                
+
+                <div class="timeline-item">
+    <span class="timeline-dot"></span>
+    <article class="card">
+      <span class="date">May 2025 – Present</span>
+      <h3 class="role">Software Engineer</h3>
+      <p class="company">EmeraldSoft <span>•</span> Karachi</p>
+      <ul class="points">
+        <li>Optimizing core algorithms for high-performance applications.</li>
+        <li>Integrating data visualization tools for data-driven decision making.</li>
+        <li>Building scalable microservices and backend architectures.</li>
+      </ul>
+    </article>
+  </div>
+
+                <!-- Job 2 -->
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <article class="card">
+                        <span class="date">May 2024 - May 2025</span>
+                        <h3 class="role">Platform Engineer</h3>
+                        <p class="company">TenPearls (Pvt.) Ltd • Karachi</p>
+                        <ul class="points">
+                            <li>Managed platform configuration and programmable automation.</li>
+                            <li>Designed and implemented REST/SOAP service integrations.</li>
+                            <li>Collaborated with analysts to ensure technical alignment with business goals.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- Internships -->
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <article class="card">
+                        <span class="date">Nov 2023 - May 2024</span>
+                        <h4 class="role">Web Development Internships</h4>
+                        <p class="company">Techriv | Oasis Infobyte | Let'sGrowMore • Karachi</p>
+                        <p class="points">Gained hands-on experience in full-stack web development and agile professional workflows.</p>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    </div>
+         </main>
+
+
+            <div id="footer"></div>
+
+
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+        <script src="js/include.js"></script>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <script>
+        // Typing Animation
+        var typed = new Typed('#typed', {
+            strings: ['Software Engineer', 'Platform Specialist', 'Data Solutions Architect', 'AI Solutions Developer'],
+            typeSpeed: 50,
+            backSpeed: 30,
+            loop: true
+        });
+
+        // Particles Configuration
+        particlesJS("particles-js", {
+            "particles": {
+                "number": { "value": 70, "density": { "enable": true, "value_area": 800 } },
+                "color": { "value": "#00d2ff" },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.25, "random": false },
+                "size": { "value": 3, "random": true },
+                "line_linked": { "enable": true, "distance": 150, "color": "#00d2ff", "opacity": 0.15, "width": 1 },
+                "move": { "enable": true, "speed": 1.5, "direction": "none", "random": false, "straight": false, "out_mode": "out", "bounce": false }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": { "onhover": { "enable": true, "mode": "repulse" }, "onclick": { "enable": true, "mode": "push" }, "resize": true },
+                "modes": { "repulse": { "distance": 100, "duration": 0.4 }, "push": { "particles_nb": 4 } }
+            },
+            "retina_detect": true
+        });
+
+        // Scroll Reveal Logic
+        const sections = document.querySelectorAll('section');
+        window.addEventListener('scroll', () => {
+            const scrollPos = window.scrollY + 200;
+            sections.forEach(section => {
+                if (scrollPos >= section.offsetTop && scrollPos < section.offsetTop + section.offsetHeight) {
+                    const id = section.getAttribute('id');
+                    document.querySelectorAll('.nav-link').forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${id}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+
+
+<script src="/js/include.js"></script>
+
+</body>
+</html>

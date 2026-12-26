@@ -1,0 +1,524 @@
+/* =========================
+ROOT VARIABLES
+========================= */
+:root {
+--reg-font: "NibPro-Regular";
+--bold-font: "NibPro-bold";
+--light-font: "NibPro-light";
+--semibold-font: "NibPro-SemiBold";
+
+--font-reg: "AtlasGrotesk-Regular";
+--font-thin: "AtlasGrotesk-Thin";
+--font-bold: "AtlasGrotesk-Bold";
+--font-black: "AtlasGrotesk-Black";
+--font-medium: "AtlasGrotesk-Medium";
+
+--olivera-font: "olivera";
+--poppins-font: "poppins";
+--poppins-font-bold: "poppins-bold";
+--poppins-font-medium: "poppins-medium";
+
+--gilroy-font: "gilroy";
+--gilroy-font-bold: "gilroy-bold";
+--gilroy-font-semibold: "gilroy-semibold";
+--gilroy-font-medium: "gilroy-medium";
+--gilroy-font-thin: "gilroy-thin";
+}
+
+
+
+.office-slider {
+    max-width: 100%;
+    width: 100%;
+    padding: 40px 30px;
+    position: relative;
+}
+
+.office-slider .office-slider-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: all 0.4s ease;
+    opacity: 0.4;
+    transform: scale(0.85);
+    object-fit: cover;
+}
+
+/* Center image highlight */
+.office-slider .slick-center .office-slider-img {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Spacing between slides */
+.office-slider .slick-slide {
+    padding: 0 15px;
+    outline: none;
+}
+
+/* Custom Styled Slick Arrows */
+.office-slider .slick-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(6px);
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: white;
+    font-size: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+}
+
+.office-slider .slick-arrow:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.office-slider .slick-prev {
+    left: -10px;
+}
+
+.office-slider .slick-next {
+    right: -10px;
+}
+
+.office-slider .slick-prev::before,
+.office-slider .slick-next::before {
+    font-family: inherit;
+    font-size: 32px;
+    color: white;
+    line-height: 1;
+}
+
+.office-slider .slick-prev::before {
+    content: "‹";
+}
+
+.office-slider .slick-next::before {
+    content: "›";
+}
+
+
+
+
+
+ /* Pure CSS (no Tailwind / CDN needed). Everything is prefixed "vm-" so it won't clash with your site CSS. */
+  .vm-section, .vm-section * { 
+    box-sizing: border-box; 
+}
+ 
+  .vm-serif { 
+    font-family: 'Olivera', 'Playfair Display', serif; 
+    font-style: italic;
+     font-weight: 500; 
+}
+  .vm-sans  { 
+    font-family: 'Poppins', sans-serif;
+ }
+ 
+  .vm-section {
+    position: relative;  
+    /* isolation: isolate;  */
+    color: #fff;
+    padding: 96px 20px;
+  }
+
+  @media (min-width: 768px) { 
+    .vm-section { padding: 128px 20px; } 
+}
+ 
+  .vm-blob { position: absolute; border-radius: 9999px; filter: blur(90px); z-index: -1; pointer-events: none; }
+  /* .vm-blob-1 { width: 420px; height: 420px; background: rgba(79,70,229,.4);  top: -96px;  left: -96px; } */
+  .vm-blob-2 { width: 380px; height: 380px; background: rgba(192,38,211,.25); top: 33%;    right: -96px; }
+  .vm-blob-3 { width: 320px; height: 320px; background: rgba(249,115,22,.2);  bottom: 0;   left: 33%; }
+ 
+  .vm-container { 
+    max-width: 1152px; 
+    margin: 0 auto; 
+}
+ 
+  /* header */
+  .vm-header { text-align: center; max-width: 768px; margin: 0 auto; }
+  .vm-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: rgba(199,210,254,.9);
+  }
+  .vm-eyebrow i { display: block; width: 32px; height: 1px; background: rgba(165,180,252,.6); }
+  .vm-title { font-size: 2.25rem; line-height: 1.15; margin: 20px 0 0; }
+  @media (min-width: 768px) { .vm-title { font-size: 3.75rem; } }
+  .vm-gradient-text {
+    background: linear-gradient(90deg, #8ea2ff, #c6a6ff 50%, #ffb48a);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .vm-lead { font-weight: 300; font-size: 1rem; line-height: 1.7; color: rgba(255,255,255,.7); margin: 24px 0 0; }
+  @media (min-width: 768px) { .vm-lead { font-size: 1.125rem; } }
+ 
+  /* grid */
+  .vm-grid { display: grid; grid-template-columns: 1fr; gap: 32px; max-width: 896px; margin: 64px auto 0; }
+  @media (min-width: 768px) { .vm-grid { grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 80px; } }
+  /* @media (min-width: 768px) { } */
+ 
+  /* card */
+  .vm-card {
+    position: relative; border-radius: 28px; overflow: hidden;
+    aspect-ratio: 4 / 5; background: #11173d;
+    border: 1px solid rgba(255,255,255,.12);
+    box-shadow: 0 30px 80px -30px rgba(0,0,0,.7);
+    transition: transform .5s cubic-bezier(.2,.8,.2,1), box-shadow .5s;
+  }
+  .vm-card:hover { 
+    box-shadow: 0 40px 90px -25px rgba(120,140,255,.45); 
+}
+
+  .vm-photo {
+    position: absolute;
+     inset: 0;
+      width: 100%;
+       height: 100%;
+        object-fit: cover;
+         object-position: top;
+         z-index: 1;
+  }
+
+  .vm-card::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(to top, rgba(7,10,32,.95) 0%, rgba(7,10,32,.55) 38%, transparent 65%);
+  }
+  .vm-fallback {
+    position: absolute; 
+    /* z-index: 1; */
+    inset: 0; 
+    display: grid; 
+    place-items: center;
+    font-size: 6rem; 
+    color: rgba(255,255,255,.25);
+    background: linear-gradient(135deg, #2a3a8f, #4b2a8f);
+  }
+  .vm-panel {
+    position: absolute; left: 14px; right: 14px; bottom: 14px; z-index: 2;
+    padding: 20px 22px; border-radius: 20px;
+    background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  }
+  .vm-chip {
+    display: inline-block; font-size: .72rem; letter-spacing: .04em;
+    padding: 4px 12px; border-radius: 9999px;
+    background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2);
+  }
+  .vm-name { font-size: 1.5rem; margin: 12px 0 0; }
+  @media (min-width: 768px) { .vm-name { font-size: 1.875rem; } }
+  .vm-role { font-size: .875rem; color: rgba(255,255,255,.7); margin: 4px 0 0; }
+  .vm-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .vm-tag { font-size: .7rem; padding: 3px 10px; border-radius: 9999px; background: rgba(142,162,255,.14); color: #c9d2ff; }
+  .vm-actions { margin-top: 16px; }
+  .vm-in {
+    display: inline-flex; align-items: center; gap: 8px; font-size: .8rem; font-weight: 500;
+    padding: 8px 14px; border-radius: 9999px; background: #fff; color: #0b1030; text-decoration: none;
+    transition: transform .25s, background .25s, color .25s;
+  }
+  .vm-in:hover { background: #0a66c2; color: #fff; transform: translateY(-2px); }
+  .vm-in:focus-visible { outline: 2px solid #8ea2ff; outline-offset: 3px; }
+  .vm-in img { width: 16px; height: 16px; }
+ 
+  /* reveal on scroll */
+  .vm-reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+  .vm-reveal.is-in { opacity: 1; transform: none; }
+  /* keep hover lift working after reveal */
+  .vm-card.vm-reveal.is-in { transition: transform .5s cubic-bezier(.2,.8,.2,1), box-shadow .5s, opacity .8s ease; }
+ 
+  @media (prefers-reduced-motion: reduce) {
+    .vm-reveal { opacity: 1; transform: none; transition: none; }
+    .vm-card, .vm-photo { transition: none; }
+  }
+
+
+
+   /* Pure CSS, no Tailwind/CDN. All classes prefixed "vv-" to avoid clashing with your site CSS. */
+  /* .vv-section, .vv-section * { box-sizing: border-box; } */
+  /* body { margin: 0; background: #070a20; } */
+ 
+  .vv-serif { font-family: 'Olivera', 'Playfair Display', serif; font-style: italic; font-weight: 500; }
+  .vv-sans  { font-family: 'Poppins', sans-serif; }
+ 
+  .vv-section {
+    position: relative; overflow: hidden; isolation: isolate; color: #fff;
+    padding: 96px 20px;
+    z-index: 1;
+    /* background: radial-gradient(1200px 600px at 50% 110%, #1c2a6b 0%, #0b1030 55%, #070a20 100%); */
+  }
+  @media (min-width: 768px) { .vv-section { padding: 128px 20px; } }
+  .vv-blob { position: absolute; border-radius: 9999px; filter: blur(100px); z-index: -1; pointer-events: none; }
+  .vv-blob-1 { width: 380px; height: 380px; background: rgba(79,70,229,.35); top: 10%; left: -120px; }
+  .vv-blob-2 { width: 340px; height: 340px; background: rgba(192,38,211,.22); bottom: 5%; right: -100px; }
+ 
+  .vv-container { width: 90%; max-width: 1152px; margin: 0 auto; }
+ 
+  /* heading */
+  .vv-header { text-align: center; margin-bottom: 56px; }
+  .vv-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: rgba(199,210,254,.9);
+  }
+  .vv-eyebrow i { display: block; width: 32px; height: 1px; background: rgba(165,180,252,.6); }
+  .vv-title { font-size: 2.5rem; line-height: 1.15; margin: 20px 0 0; }
+  @media (min-width: 768px) { .vv-title { font-size: 4rem; } }
+  .vv-gradient-text {
+    background: linear-gradient(90deg, #8ea2ff, #c6a6ff 50%, #ffb48a);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+ 
+  /* video frame: scales up as you scroll (set by JS via --vv-scale) */
+  .vv-stage { display: flex; justify-content: center; }
+  .vv-frame {
+    /* --vv-scale: .82; */
+    position: relative; 
+    width: 100%; 
+    max-width: 1000px; 
+    aspect-ratio: 16 / 9;
+    border-radius: 24px; 
+    overflow: hidden; 
+    /* background: #0b1030; */
+    border: 1px solid rgba(255,255,255,.14);
+    box-shadow: 0 40px 100px -30px rgba(0,0,0,.8), 0 0 0 8px rgba(255,255,255,.04);
+    /* transform: scale(var(--vv-scale)); transform-origin: center top; */
+    /* will-change: transform; */
+  }
+  .vv-frame::before { /* glow behind frame */
+    content: ""; position: absolute; 
+    inset: -2px; 
+    /* z-index: -1;  */
+    border-radius: 26px;
+    background: linear-gradient(135deg, rgba(142,162,255,.5), rgba(198,166,255,.2), rgba(255,180,138,.4));
+    filter: blur(24px); opacity: .5; 
+    transition: opacity .5s;
+  }
+  .vv-frame:hover::before { opacity: .9; }
+ 
+  /* .vv-video {
+    display: block; width: 100%; height: 100%; object-fit: cover;
+    filter: grayscale(1) contrast(1.05); transition: filter .6s ease, transform 1.2s cubic-bezier(.2,.8,.2,1);
+  } */
+  .vv-frame:hover .vv-video, .vv-frame:focus-within .vv-video { filter: grayscale(0) contrast(1); transform: scale(1.02); }
+  @media (hover: none) { .vv-video { filter: none; } } 
+ 
+  .vv-frame::after { /* soft bottom shade so controls stay readable */
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(to top, rgba(7,10,32,.65), transparent 40%);
+  }
+ 
+  /* controls */
+  .vv-controls { position: absolute; left: 16px; right: 16px; bottom: 16px; z-index: 2; display: flex; align-items: center; gap: 10px; }
+  .vv-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    height: 44px; min-width: 44px; padding: 0 16px; border-radius: 9999px; cursor: pointer;
+    font: 500 .8rem 'Poppins', sans-serif; color: #fff;
+    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25);
+    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    transition: background .25s, transform .25s;
+  }
+  .vv-btn:hover { background: rgba(255,255,255,.24); transform: translateY(-2px); }
+  .vv-btn:focus-visible { outline: 2px solid #8ea2ff; outline-offset: 3px; }
+  .vv-btn svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+  .vv-spacer { flex: 1; }
+  .vv-hint { font-size: .75rem; color: rgba(255,255,255,.7); display: none; }
+  @media (min-width: 640px) { .vv-hint { display: block; } }
+ 
+  /* thin progress bar */
+  .vv-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255,255,255,.15); z-index: 3; }
+  .vv-progress span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #8ea2ff, #ffb48a); }
+ 
+  /* reveal */
+  .vv-reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+  .vv-reveal.is-in { opacity: 1; transform: none; }
+ 
+  @media (prefers-reduced-motion: reduce) {
+    .vv-reveal { opacity: 1; transform: none; transition: none; }
+    .vv-frame { --vv-scale: 1 !important; }
+    .vv-video { transition: none; }
+  }
+
+
+
+
+
+
+
+
+  /* 100% CSS. No JavaScript, no Tailwind, no GSAP.
+     The horizontal "pinned" scroll uses CSS scroll-driven animations (Chrome, Edge, Safari 26+).
+     Browsers without support automatically get a clean stacked layout instead. */
+ 
+  @property --n { syntax: '<integer>'; inherits: false; initial-value: 9; }  /* the "9" counter */
+  @property --i { syntax: '<integer>'; inherits: false; initial-value: 1; }  /* chapter index 01..04 */
+ 
+  .vj-section, .vj-section * { box-sizing: border-box; }
+  body { margin: 0; background: #08091a; }
+ 
+  .vj-section {
+    --ink: #08091a; --ivory: #f2ece1; --muted: rgba(242,236,225,.55);
+    --gold: #cdb48a; --hair: rgba(242,236,225,.16);
+    position: relative; color: var(--ivory); background: var(--ink);
+  }
+  .vj-serif { font-family: 'Olivera', 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 300; }
+  .vj-sans  { font-family: 'Poppins', sans-serif; }
+ 
+  .vj-stage {
+    position: relative; overflow: hidden; isolation: isolate; display: flex; align-items: center;
+    min-height: 100vh;
+    background: radial-gradient(900px 500px at 50% 55%, rgba(34,30,78,.55), transparent 70%), var(--ink);
+  }
+  /* film grain */
+  /* .vj-stage::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; opacity: .07; pointer-events: none; mix-blend-mode: screen;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  } */
+  .vj-orb {
+    position: absolute; z-index: -1; pointer-events: none; top: 50%; left: 30%;
+    width: 520px; height: 520px; border-radius: 50%; filter: blur(140px); opacity: .5; transform: translate(-50%, -50%);
+    background: radial-gradient(at 30% 50%, rgb(208,128,255) 0%, rgba(134,76,255,.7) 40%, rgba(98,0,255,.35) 65%, transparent 80%);
+  }
+ 
+  /* ───────── AI neural-network backdrop (inline SVG + CSS animation) ───────── */
+  .vj-net {
+    position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0,0,0,.4) 38%, rgba(0,0,0,.4) 62%, #000 100%);
+            mask-image: linear-gradient(to bottom, #000 0%, rgba(0,0,0,.4) 38%, rgba(0,0,0,.4) 62%, #000 100%);
+  }
+  .vj-net .lines line { stroke: rgba(170,140,255,.22); stroke-width: 1; }
+  .vj-net .lines line.g { stroke: rgba(205,180,138,.22); }
+  .vj-net .pulse { fill: none; stroke: rgba(255,238,210,.95); stroke-width: 2; stroke-linecap: round;
+    stroke-dasharray: 3 97; stroke-dashoffset: 0; animation: vj-flow 7s linear infinite; filter: drop-shadow(0 0 4px rgba(205,180,138,.9)); }
+  .vj-net .pulse:nth-child(2n)   { animation-duration: 9s;  animation-delay: -3s; }
+  .vj-net .pulse:nth-child(3n)   { animation-duration: 6s;  animation-delay: -5s; }
+  .vj-net .pulse:nth-child(4n+1) { animation-duration: 11s; animation-delay: -1s; }
+  .vj-net .nodes circle { animation: vj-twinkle 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .vj-net .nodes .v { fill: rgb(196,172,255); filter: drop-shadow(0 0 6px rgba(170,140,255,.9)); }
+  .vj-net .nodes .g { fill: rgb(214,190,150); filter: drop-shadow(0 0 6px rgba(205,180,138,.9)); }
+  .vj-net .nodes circle:nth-child(2n)   { animation-duration: 5.5s; animation-delay: -1.5s; }
+  .vj-net .nodes circle:nth-child(3n)   { animation-duration: 3.4s; animation-delay: -2.5s; }
+  .vj-net .nodes circle:nth-child(5n)   { animation-duration: 6.5s; animation-delay: -4s; }
+  .vj-net .float { animation: vj-float 24s ease-in-out infinite alternate; }
+ 
+  @keyframes vj-flow    { to { stroke-dashoffset: -100; } }
+  @keyframes vj-twinkle { 0%,100% { opacity: .45; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.35); } }
+  @keyframes vj-float   { from { transform: translate(-10px, 6px); } to { transform: translate(14px, -8px); } }
+ 
+  /* ───────── chrome (hidden in stacked layout) ───────── */
+  .vj-top, .vj-bottom { position: absolute; left: 0; right: 0; padding: 0 clamp(20px, 4vw, 56px); display: none; }
+  .vj-top { top: 40px; justify-content: space-between; align-items: center; }
+  .vj-bottom { bottom: 40px; }
+  .vj-label { font-size: .7rem; letter-spacing: .32em; text-transform: uppercase; color: var(--muted); }
+  .vj-label b { color: var(--gold); font-weight: 400; }
+  .vj-cur { counter-reset: vji var(--i); font-weight: 400; color: var(--gold); }
+  .vj-cur::before { content: counter(vji, decimal-leading-zero); }
+ 
+  .vj-rail { position: relative; height: 1px; background: var(--hair); }
+  .vj-fill { position: absolute; inset: 0; background: var(--gold); transform: scaleX(0); transform-origin: left; }
+  .vj-ticks { position: absolute; inset: 0; display: flex; justify-content: space-between; }
+  .vj-ticks i { width: 5px; height: 5px; margin-top: -2px; border-radius: 50%; background: var(--ink); border: 1px solid var(--hair); }
+ 
+  /* ───────── chapters (default = stacked, readable everywhere) ───────── */
+  .vj-track {
+    display: flex; flex-direction: column; gap: 72px; padding: 120px clamp(20px, 6vw, 56px);
+    font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: 1.12;
+  }
+  .vj-chapter { position: relative; }
+  .vj-chapter .vj-label { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+  .vj-chapter .vj-label::after { content: ""; width: 56px; height: 1px; background: var(--hair); }
+  .vj-phrase { margin: 0; }
+
+  .vj-phrase em { font-style: italic; color: var(--gold); }
+  .vj-under { position: relative; display: inline-block; }
+  .vj-under::after { content: ""; position: absolute; left: 0; right: 0; bottom: .02em; height: 1px; background: var(--gold); }
+ 
+  .vj-num {
+    display: inline-block; font-weight: 300; line-height: .85; margin: 0 .08em; font-size: 2.4em;
+    color: transparent; -webkit-text-stroke: 1px var(--gold);
+  }
+  .vj-count { counter-reset: vjn var(--n); }
+  .vj-count::before { content: counter(vjn); }
+  .vj-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+ 
+  @keyframes vj-rise  { from { opacity: 0; transform: translateY(24px); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+  @keyframes vj-count { from { --n: 0; } to { --n: 9; } }
+  @keyframes vj-line  { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+ 
+  /* Stacked layout + scroll-driven reveals (phones, or browsers with timelines but narrow screens) */
+  @supports (animation-timeline: view()) {
+    .vj-chapter { animation: vj-rise linear backwards; animation-timeline: view(); animation-range: entry 5% entry 70%; }
+    .vj-count   { animation: vj-count linear both;     animation-timeline: view(); animation-range: entry 20% entry 90%; }
+    .vj-under::after { transform-origin: left; animation: vj-line linear both; animation-timeline: view(); animation-range: entry 40% entry 100%; }
+  }
+ 
+  /* ───────── PINNED HORIZONTAL MODE (desktop, motion allowed, timelines supported) ───────── */
+  @media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: scroll()) {
+ 
+      /* The section is 400vh tall; its sticky stage stays on screen while you scroll through it.
+         Want it faster/slower? Change 400vh here AND the percentages below are based on it:
+         pinned part of the scroll = cover 20% → cover 80% (correct for 400vh). */
+      /* .vj-section { height: 400vh; view-timeline: --vjs block; } */
+      .vj-stage   { position: sticky; top: 0; height: 100vh; min-height: 0; }
+      .vj-top     { display: flex; }
+      /* .vj-bottom  { display: block; } */
+ 
+      .vj-track {
+        flex-direction: column; align-items: center; gap: 0; width: max-content; padding: 0 10vw 0 12vw;
+        /* font-size: clamp(2.6rem, 5.6vw, 5.4rem); */
+        animation: vj-slide linear both; animation-timeline: --vjs; animation-range: cover 20% cover 80%;
+      }
+      @keyframes vj-slide { to { transform: translateX(calc(-100% + 100vw)); } }
+ 
+      .vj-chapter { padding-right: 9vw; margin-right: 9vw; border-right: 1px solid var(--hair); animation-timeline: --vjs; animation-fill-mode: both; }
+      .vj-chapter:last-child { border-right: 0; 
+        /* margin-right: 0; 
+        padding-right: 0;  */
+    }
+      /* .vj-phrase { white-space: nowrap; } */
+ 
+      /* each chapter comes into focus in turn (never fully hidden, so nothing feels missing) */
+      /* @keyframes vj-focus { from { opacity: .22; filter: blur(5px); transform: translateY(14px); } to { opacity: 1; filter: none; transform: none; } }
+      .vj-chapter { animation-name: vj-focus; animation-timing-function: linear; }
+      .vj-chapter:nth-child(1) { animation-range: cover 14% cover 24%; }
+      .vj-chapter:nth-child(2) { animation-range: cover 30% cover 42%; }
+      .vj-chapter:nth-child(3) { animation-range: cover 46% cover 58%; }
+      .vj-chapter:nth-child(4) { animation-range: cover 62% cover 74%; } */
+ 
+      .vj-count { animation-timeline: --vjs; animation-range: cover 22% cover 34%; }
+      .vj-under::after { animation-timeline: --vjs; }
+      .vj-chapter:nth-child(1) .vj-under::after { animation-range: cover 26% cover 34%; }
+      .vj-chapter:nth-child(3) .vj-under::after { animation-range: cover 56% cover 66%; }
+ 
+      /* chapter counter 01 → 04 */
+      @keyframes vj-idx { from { --i: 1; } to { --i: 4; } }
+      .vj-cur { animation: vj-idx linear both; animation-timeline: --vjs; animation-range: cover 24% cover 76%; }
+ 
+      /* progress hairline + ticks */
+      @keyframes vj-fillbar { to { transform: scaleX(1); } }
+      .vj-fill { animation: vj-fillbar linear both; animation-timeline: --vjs; animation-range: cover 20% cover 80%; }
+      @keyframes vj-tickon { to { background: var(--gold); border-color: var(--gold); } }
+      .vj-ticks i { animation: vj-tickon linear both; animation-timeline: --vjs; }
+      .vj-ticks i:nth-child(1) { animation-range: cover 19% cover 21%; }
+      .vj-ticks i:nth-child(2) { animation-range: cover 39% cover 41%; }
+      .vj-ticks i:nth-child(3) { animation-range: cover 59% cover 61%; }
+      .vj-ticks i:nth-child(4) { animation-range: cover 79% cover 81%; }
+ 
+      /* glow orb and neural network drift as you scroll */
+      @keyframes vj-orbmove { from { left: 12%; } to { left: 88%; } }
+      .vj-orb { animation: vj-orbmove linear both; animation-timeline: --vjs; animation-range: cover 20% cover 80%; }
+      @keyframes vj-par { to { transform: translateX(-6%); } }
+      .vj-net { animation: vj-par linear both; animation-timeline: --vjs; animation-range: cover 0% cover 100%; width: 112%; }
+    }
+  }
+ 
+  @media (prefers-reduced-motion: reduce) {
+    .vj-net .pulse, .vj-net .nodes circle, .vj-net .float { animation: none; }
+    .vj-chapter, .vj-count, .vj-under::after { animation: none; }
+  }
